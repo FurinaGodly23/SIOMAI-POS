@@ -1,0 +1,300 @@
+/* Ana Siomai FC - Mobile & Tablet Optimization CSS */
+
+/* Universal Touch Improvements */
+* {
+    -webkit-tap-highlight-color: rgba(233, 30, 99, 0.3);
+    -webkit-touch-callout: none;
+}
+
+/* Smooth scrolling for all devices */
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+/* Prevent zoom on inputs */
+input, select, textarea {
+    font-size: 16px !important;
+}
+
+/* Better button touch targets */
+.btn, button, .menu-item, .category-btn {
+    min-height: 44px;
+    min-width: 44px;
+    touch-action: manipulation;
+    cursor: pointer;
+}
+
+/* Tablet-specific optimizations */
+@media (min-width: 768px) and (max-width: 1024px) {
+    /* POS System tablet layout */
+    .pos-container {
+        padding: 15px;
+    }
+    
+    .menu-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 15px;
+    }
+    
+    .order-panel-tablet {
+        position: sticky;
+        top: 20px;
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+    
+    /* Analytics dashboard tablet layout */
+    .analytics-tablet {
+        padding: 15px;
+    }
+    
+    .stats-grid-tablet {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+    
+    /* Form improvements for tablets */
+    .form-tablet {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .form-tablet .form-control {
+        padding: 12px 15px;
+        font-size: 1rem;
+    }
+    
+    .form-tablet .btn {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+}
+
+/* Phone-specific optimizations */
+@media (max-width: 767px) {
+    /* Full-width containers */
+    .container, .container-fluid {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    /* Stack elements vertically */
+    .row {
+        margin-left: -10px;
+        margin-right: -10px;
+    }
+    
+    .col, [class*="col-"] {
+        padding-left: 10px;
+        padding-right: 10px;
+        margin-bottom: 15px;
+    }
+    
+    /* Larger touch targets */
+    .btn {
+        padding: 15px 20px;
+        font-size: 1.1rem;
+        border-radius: 10px;
+        margin: 5px 0;
+    }
+    
+    /* Better form elements */
+    .form-control {
+        padding: 15px;
+        font-size: 1rem;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+    
+    .form-label {
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    
+    /* Improved tables for mobile */
+    .table-responsive {
+        border-radius: 10px;
+        overflow-x: auto;
+    }
+    
+    .table {
+        font-size: 0.85rem;
+        margin-bottom: 0;
+    }
+    
+    .table th {
+        font-size: 0.8rem;
+        padding: 12px 8px;
+        white-space: nowrap;
+    }
+    
+    .table td {
+        padding: 12px 8px;
+        vertical-align: middle;
+    }
+    
+    /* Modal improvements */
+    .modal-dialog {
+        margin: 10px;
+        max-width: calc(100% - 20px);
+    }
+    
+    .modal-content {
+        border-radius: 15px;
+    }
+    
+    .modal-header {
+        padding: 20px 15px 10px;
+        border-bottom: 1px solid #e9ecef;
+    }
+    
+    .modal-title {
+        font-size: 1.2rem;
+    }
+    
+    .modal-body {
+        padding: 15px;
+        max-height: 60vh;
+        overflow-y: auto;
+    }
+    
+    .modal-footer {
+        padding: 10px 15px 20px;
+        border-top: 1px solid #e9ecef;
+        flex-direction: column;
+    }
+    
+    .modal-footer .btn {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+/* Landscape phone optimizations */
+@media (max-width: 767px) and (orientation: landscape) {
+    .pos-header {
+        padding: 10px 0;
+    }
+    
+    .pos-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .menu-section {
+        padding: 15px;
+    }
+    
+    .category-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .category-btn {
+        width: auto;
+        min-width: 100px;
+        padding: 12px 16px;
+        margin: 5px;
+    }
+    
+    .order-panel {
+        max-height: 40vh;
+        overflow-y: auto;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 480px) {
+    .pos-header h1 {
+        font-size: 1.4rem;
+    }
+    
+    .menu-item {
+        padding: 20px 15px;
+        margin-bottom: 10px;
+    }
+    
+    .item-name {
+        font-size: 1rem;
+    }
+    
+    .item-price {
+        font-size: 1.2rem;
+    }
+    
+    .btn {
+        padding: 12px 15px;
+        font-size: 1rem;
+    }
+    
+    .form-control {
+        padding: 12px;
+        font-size: 1rem;
+    }
+}
+
+/* High DPI screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .menu-item, .btn, .card {
+        border-width: 0.5px;
+    }
+}
+
+/* iOS specific fixes */
+@supports (-webkit-touch-callout: none) {
+    .form-control {
+        border-radius: 10px;
+        -webkit-appearance: none;
+    }
+    
+    .btn {
+        -webkit-appearance: none;
+        border: none;
+    }
+    
+    input[type="date"] {
+        -webkit-appearance: none;
+        background: white;
+    }
+}
+
+/* Android specific fixes */
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+    .form-control:focus {
+        outline: none;
+        box-shadow: 0 0 0 0.2rem rgba(233, 30, 99, 0.25);
+    }
+}
+
+/* Print optimizations */
+@media print {
+    .btn, .nav-pills, .modal, .alert {
+        display: none !important;
+    }
+    
+    .container, .container-fluid {
+        width: 100% !important;
+        max-width: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    
+    .card {
+        border: 1px solid #000 !important;
+        break-inside: avoid;
+    }
+    
+    .table {
+        border-collapse: collapse !important;
+    }
+    
+    .table th, .table td {
+        border: 1px solid #000 !important;
+        padding: 8px !important;
+    }
+}
